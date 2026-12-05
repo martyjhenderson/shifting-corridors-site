@@ -13,7 +13,7 @@ scenarios:
     system: Pathfinder
     edition: 2E
     type: Adventure
-    levels: '10'
+    levels: '10-10'
     pregens: true
     signupUrl: 'https://www.rpgchronicles.net/session/b8d04c64-cbc4-44ae-8764-ac82d8aac784/pregame'
 ---
