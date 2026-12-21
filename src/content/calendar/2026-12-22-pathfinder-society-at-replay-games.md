@@ -6,6 +6,7 @@ address: 617 Center Point Rd NE, Cedar Rapids, IA 52402
 startTime: '17:30'
 endTime: '21:30'
 playerCap: 6
+cancelled: true
 scenarios:
   - name: The Road Less Traveled (Creep Season 1)
     system: Pathfinder
