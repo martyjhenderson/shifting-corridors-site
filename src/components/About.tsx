@@ -138,12 +138,6 @@ const About: React.FC = () => {
             </a>
             <span className="store-details">North Liberty, IA - 1st and 3rd Sundays</span>
           </li>
-          <li>
-            <a href="https://www.replaycr.com/" target="_blank" rel="noopener noreferrer" className="store-name">
-              Replay Games
-            </a>
-            <span className="store-details">Cedar Rapids, IA - every other Tuesday</span>
-          </li>
         </StoreList>
       </Content>
     </AboutContainer>
